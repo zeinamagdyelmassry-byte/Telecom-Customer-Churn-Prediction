@@ -1,0 +1,4 @@
+Task,Model,Primary Metric,CV Score,Test Score,Selection Status,Deployment Status,Model File
+Binary Classification,XGBoost,F1-Score,0.7737606204702502,0.7804878048780488,Preferred Model,Requires Further Validation,binary_xgboost_optimized.pkl
+Multiclass Classification,Random Forest + SMOTENC,Macro F1,0.23645957867203746,0.24400535652319327,Best Observed Test Performer,Experimental,multiclass_random_forest_optimized.pkl
+Multiclass Classification,XGBoost + SMOTENC,Macro F1,0.2616809789811233,0.21235771735732034,Cross-Validation Winner,Experimental,multiclass_xgboost_optimized.pkl

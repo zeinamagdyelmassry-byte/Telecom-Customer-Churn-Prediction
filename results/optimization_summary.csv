@@ -1,0 +1,5 @@
+Task,Model,Best CV Score,Metric
+Binary,XGBoost,0.7737606204702502,F1
+Binary,Random Forest,0.7647716874202972,F1
+Multiclass,XGBoost + SMOTENC,0.2616809789811233,Macro F1
+Multiclass,Random Forest + SMOTENC,0.23645957867203746,Macro F1

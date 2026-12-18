@@ -11,6 +11,9 @@ __pycache__/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
+# Anaconda project metadata
+/anaconda_projects/
+
 # Datasets
 /data/
 
@@ -20,6 +23,7 @@ __pycache__/
 # Environment variables and secrets
 .env
 .env.*
+/.venv_verify/
 
 # IDE settings
 .vscode/
